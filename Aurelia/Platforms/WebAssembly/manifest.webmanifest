@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "Aurelia",
+  "display": "standalone",
+  "name": "Aurelia",
+  "short_name": "Aurelia",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
